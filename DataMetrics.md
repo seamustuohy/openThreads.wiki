@@ -48,20 +48,20 @@ Sample Question: Who are the top posters?
 ### Activity Score
 An activity score is determined by quantity of:
 * Initiated conversations: this metric shows who is framing the conversations
-** Top Poster = 
+    * Top Poster = 
 * Responses: metric shows who is shaping the discussions
-** Quantity of posts: 
-*** Top Poster: Dominating the conversation
-*** Small: Start/add to conversation but allow community to guide discussion
-** Time taken to respond
+    * Quantity of posts: 
+        * Top Poster: Dominating the conversation
+        * Small: Start/add to conversation but allow community to guide discussion
+    * Time taken to respond
 
 ### Influence Score
 Influence is determined by: 
 * Initiation dialogue: this metric shows the community interest and involvement in topics 
-** Quantity of posts
-** Time taken to respond
-** Ratio of initial poster vs others in thread
-*** How does influence effect the willingness of less known posters to respond?
+    * Quantity of posts
+    * Time taken to respond
+    * Ratio of initial poster vs others in thread
+        * How does influence effect the willingness of less known posters to respond?
 * Dialogue with new people: metric is a reflection to how the community reacts to growth and how accepting they are of new members. 
 
 ### Relation Score
