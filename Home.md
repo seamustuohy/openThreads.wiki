@@ -1,5 +1,10 @@
 Welcome to the openThreads wiki!
 
-[Initial Research Questions](wiki/Initial-Questions)
+##  About
+<description of the project>
 
-[Data Metrics](wiki/DataMetrics)
+## Research Notes
+Some of our research notes so far...
+
+* [Initial Research Questions](wiki/Initial-Questions)
+* [Data Metrics](wiki/DataMetrics)
