@@ -1,4 +1,5 @@
 Welcome to the openThreads wiki!
 
-Initial Research Questions: [Initial Questions]
-DataMetrics: [DataMetrics]
+[Initial Research Questions](wiki/Initial-Questions)
+
+[Data Metrics](wiki/DataMetrics)
