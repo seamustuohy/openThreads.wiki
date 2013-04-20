@@ -1,0 +1,26 @@
+## Gender and OpenSource
+[Where Are the Women in Wikipedia](http://www.nytimes.com/roomfordebate/2011/02/02/where-are-the-women-in-wikipedia): NYtimes debate
+* < 15% female contributor participation
+* Wikipedia 2010 Survey results (interesting!) 
+
+## Mailing List Participation
+[Evaluating Open Source Participation by Email Traffic](http://redmonk.com/sogrady/2010/10/05/open-source-email-traffic/)
+* comparison of open mailing list participation by domain
+* goes back to 1998
+* inludes messages from google, facebook and twitter
+* “Anyway, on to the data. Let’s look at how the big boys compare first.”
+
+[More Bad English Please](http://ostatic.com/blog/more-bad-english-please)
+* “Most communities, and certainly those worth one's time as a contributor, are eager to hear from everyone. Even if that means a bit of extra work understanding someone.“
+* Comments to article also very interesting.  Good quotes. 
+
+## Tactics for Change
+[An Open Letter to Women in Technology](https://medium.com/about-work/405b2d12d213?s) by @shanley
+
+## Discourse Analysis
+[Wikipedia Article](https://en.wikipedia.org/wiki/Discourse_analysis)
+
+## Measurement Methodologies
+[Software Engineering Institute](http://www.sei.cmu.edu/measurement/start/planning/)
+* Measurement and analysis helps organizations understand and improve their performance
+[Measurement and Analysis](https://en.wikipedia.org/wiki/Process_area_%28CMMI%29#Measurement_and_Analysis_.28MA.29): wikipedia article
