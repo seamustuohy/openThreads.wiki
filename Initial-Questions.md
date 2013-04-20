@@ -23,7 +23,7 @@ _Starting _
     * What is the gender breakdown of posting vs. lurking? 
 * Leadership
     * What is the gender breakdown of top posters? 
-    * Who is the leading female voice? 
+    * Who is the leading voice by gender? 
     * How much do leaders generate new posts or respond to existing posts?
 * Timing
     * If we estimate that every 100 words take 30 seconds, how much time are people spending on mailist list?
