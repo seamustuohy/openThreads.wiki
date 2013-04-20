@@ -1,7 +1,7 @@
 Welcome to the openThreads wiki!
 
 ##  About
-<description of the project>
+description of the project
 
 ## Research Notes
 Some of our research notes so far...
