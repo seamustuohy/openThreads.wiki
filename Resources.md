@@ -14,6 +14,8 @@
 * “Most communities, and certainly those worth one's time as a contributor, are eager to hear from everyone. Even if that means a bit of extra work understanding someone.“
 * Comments to article also very interesting.  Good quotes. 
 
+[Visualizing Email Traffic](http://thesocietypages.org/graphicsociology/2012/11/20/visualizing-email-traffic/)
+
 ## Tactics for Change
 [An Open Letter to Women in Technology](https://medium.com/about-work/405b2d12d213?s) by @shanley
 
@@ -36,3 +38,4 @@
 * Nathaniel Tkacz â€“ Open sesame http://www.aeonmagazine.com/world-views/nathaniel-tkacz-open-source-government/
 * http://jamellebouie.net/blog/2013/2/3/and-read-all-over 
 * Free as in sexist: http://www.uic.edu/htbin/cgiwrap/bin/ojs/index.php/fm/article/view/4291/3381
+* Women getting into DataVzi http://www.visualisingdata.com/index.php/2013/04/women-attending-data-visualisation-training-analysis/
