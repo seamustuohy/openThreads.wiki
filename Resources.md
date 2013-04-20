@@ -24,3 +24,15 @@
 [Software Engineering Institute](http://www.sei.cmu.edu/measurement/start/planning/)
 * Measurement and analysis helps organizations understand and improve their performance
 [Measurement and Analysis](https://en.wikipedia.org/wiki/Process_area_%28CMMI%29#Measurement_and_Analysis_.28MA.29): wikipedia article
+
+## TO SORT
+* Margarita Quihuis - http://captology.stanford.edu/ & BJ Fobb
+* F/OSS - state of gender studies
+* The gender gap - wikipedia
+* The tea lounge - wikipedia
+* Niki Kittur - collaboration on wikipedia - http://kittur.org/ 
+* The Smart-Talk Trap in the Era of Social Media (and What to Do About It) http://irevolution.net/2011/05/26/smart-talk-trap/ 
+* Meritocracy Myth: http://dish.andrewsullivan.com/2013/02/06/techs-meritocracy-myth/ 
+* Nathaniel Tkacz â€“ Open sesame http://www.aeonmagazine.com/world-views/nathaniel-tkacz-open-source-government/
+* http://jamellebouie.net/blog/2013/2/3/and-read-all-over 
+* Free as in sexist: http://www.uic.edu/htbin/cgiwrap/bin/ojs/index.php/fm/article/view/4291/3381
