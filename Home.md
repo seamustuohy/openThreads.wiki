@@ -1,4 +1,4 @@
-Welcome to the openThreads wiki!
+Welcome to the openthreads wiki!
 
 ##  About
 description of the project
