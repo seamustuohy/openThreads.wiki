@@ -8,7 +8,7 @@ Some of our research notes so far...
 
 * [Initial Research Questions](wiki/Initial-Questions)
 * [Data Metrics](wiki/DataMetrics)
-* [Resources](wiki/Resources)
+* [Readings](wiki/Resources)
 * [Visualization](wiki/Visualization)
 
 ### Links that might be useful
