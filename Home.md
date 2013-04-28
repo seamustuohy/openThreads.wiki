@@ -11,6 +11,7 @@ Some of our research notes so far...
 * [Data Metrics](wiki/DataMetrics)
 * [Readings](wiki/Resources)
 * [Visualization](wiki/Visualization)
+* [Coding Open Threads - A journey](wiki/StepByStep001)
 
 ### Links that might be useful
 * [Google Groups Parsing](http://saturnboy.com/2010/03/scraping-google-groups/)
