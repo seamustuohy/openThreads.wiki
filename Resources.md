@@ -38,5 +38,5 @@
 * Nathaniel Tkacz â€“ Open sesame http://www.aeonmagazine.com/world-views/nathaniel-tkacz-open-source-government/
 * http://jamellebouie.net/blog/2013/2/3/and-read-all-over 
 * Free as in sexist: http://www.uic.edu/htbin/cgiwrap/bin/ojs/index.php/fm/article/view/4291/3381
-* Women getting into DataVzi http://www.visualisingdata.com/index.php/2013/04/women-attending-data-visualisation-training-analysis/
+* Women getting into DataViz http://www.visualisingdata.com/index.php/2013/04/women-attending-data-visualisation-training-analysis/
 * Wikipedia Women Novelists Controversy: http://www.nybooks.com/blogs/nyrblog/2013/apr/29/wikipedia-women-problem/?utm_medium=email&utm_campaign=April+30+2013&utm_content=April+30+2013+CID_8bd21853d2f0060e85d0b55a1f1f08b3
