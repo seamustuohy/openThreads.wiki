@@ -43,6 +43,8 @@
 * Perl: The Next Generation https://www.youtube.com/watch?v=TAOxGjNbp_Y
 * CERN offers UN advice about bringing women into science http://www.symmetrymagazine.org/article/april-2013/cern-offers-un-recommendations-on-bringing-women-into-science
 * Open Source Initiative's Code of Conduct: http://opensource.org/codeofconduct
+* Civic Engagement in Digital Age Pew Study - http://pewinternet.org/Reports/2013/Civic-Engagement.aspx
+* Civic Engagement in Digital Age Pew Study - Steven Clift Notes: http://blog.e-democracy.org/posts/1888
 
 * Karen Sandler's Talk: Bringing more women into FOSS https://video.linux.com/videos/collaboration-summit-2013-bringing-more-women-to-free-and-open-source-software
 * Article about Karen's talk Bringing women into FOSS https://www.linux.com/news/featured-blogs/200-libby-clark/714599-women-in-free-open-source-software
