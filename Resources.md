@@ -49,3 +49,4 @@
 * Karen Sandler's Talk: Bringing more women into FOSS https://video.linux.com/videos/collaboration-summit-2013-bringing-more-women-to-free-and-open-source-software
 * Article about Karen's talk Bringing women into FOSS https://www.linux.com/news/featured-blogs/200-libby-clark/714599-women-in-free-open-source-software
 * Reactions to the article & talk: https://plus.google.com/+gnome/posts/jUSheJrbttC
+* Ethnicity Trends in CS: http://rarlindseysmash.com/posts/2013-05-08-trends
