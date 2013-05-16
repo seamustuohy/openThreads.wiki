@@ -1,44 +1,46 @@
 ## Data Structures
 
 ### Participant
-* id
-* total # of posts
-* response metric - replies / total # 
-* starter metric - threads started / total #
-* conversation generator metric - threads started / average number of replies to thread (or total? not sure)
-* control metric - # of replies / # threads started by participant
-* time spent per email metric - words per email (given a words per minute count) avg, max, min
-* time spent per thread metric - words per email thread aggregated for the thread
+* participantID
+* totalPosts
+* averageReplies
+* starter : threads started / total #
+* engagement : Average number of replies a user has per thread
+* response : replies/ total 
+* control : # of replies / # threads started by participant
+* timeSpent : total time spent
+* name
+* list
 * gender
-* type: active, passive, one time
-* started participation in list (timestamp/date)
-* message array
-* thread array
+* entryTime
+* lastPost
+* messages
+* threads
+* type: participant
+* TODO Later: conversation generator metric - threads started / average number of replies to thread (or total? not sure)
 
 ### Message
-* id
-* time spent metric - words per email (given a words per minute count)
-* message type: categorical (forward, question, reply, ...)
-* start timedate
-* end timedate
-* gender of the sender
-* sender type (active, passive, first time)
-* topic/category: maybe something about the listserv topic generally? for when we compare lists.. tbd
-* thread id
-* participant id
+* msgID
+* list
+* minutes : time spent metric - words per email (given a words per minute count)
+* msgType : message type, categorical (forward, question, reply, ...)
+* date : sent timedate
+* gender : gender of the sender
+* threadID
+* participantID
+* type: message
 
 ### Thread
-* id
-* time spent metric - words per email (given a words per minute count): sum, avg, max, min
-* thread type: information sharing, contentious, collaborative, ... [ not sure how we would characterize this]
+* threadID
+* writingTime : minutes spent
+* list
 * start timedate
 * end timedate
-* gender balance ( % male or a count of each gender?)
-* participant balance (actives, passives, first timers)
-* topic: maybe something about the listserv topic generally? for when we compare lists.. tbd
-* message array 
-* participant array
-
+* calendarTime: total calendar time of the thread
+* genderBalance : count of gender
+* participants
+* messages
+* type: thread
 
 
 ## Why is this metric important?
