@@ -1,5 +1,3 @@
-# OpenThreads: Visualizing Open Communications
-
 Welcome to the openthreads wiki!
 
 ##  About
