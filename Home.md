@@ -1,11 +1,10 @@
 Welcome to the openthreads wiki!
 
-##  About
-**OpenThreads: Visualizing Open Communications**
+## OpenThreads: Visualizing Open Communications
 
 OpenThreads is a platform for analysis and visualization of mailing lists. The tools included here make it possible to parse the conversations from pipermail and mailman lists into participants, messages, and threads for visualization and analysis. Our goal is to create an open platform that everyone can use to analyze their communities, with a goal of provoking conversation around how open our communities are and how to continue to improve upon the quality and diversity of that openness.
 
-## Longer Statement
+## More About
 Open digital spaces claim by their very nature that all are welcome to participate. But anyone who has witnessed the snub of a newbie, cringed at the tantrums of leaders, jousted for their technical supremacy, or simply hesitated... with that first post. In other words -- all of us -- know that these digital spaces are not always the utopia of collaboration. While the doors are technically open to anyone with access, many communities are ranked structures which require a pledge process to prove one’s merit to join. 
 
 In every context we encounter, we carry our personal experiences as biases to that context. Our digital communities, like our offline worlds-- are fashioned with these same complexities and biases, and embed them in our language and dialog. For those who develop, advocate or use open source software -- these dialogs are important.  The technologies we build are not distinct from the conversations we create around them. Our conversations are encoded in the technologies we build. If these communities are not inclusive and open, then how truly do the tools we build match the values we claim to uphold? 
