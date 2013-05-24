@@ -45,8 +45,8 @@
 * Open Source Initiative's Code of Conduct: http://opensource.org/codeofconduct
 * Civic Engagement in Digital Age Pew Study - http://pewinternet.org/Reports/2013/Civic-Engagement.aspx
 * Civic Engagement in Digital Age Pew Study - Steven Clift Notes: http://blog.e-democracy.org/posts/1888
-
 * Karen Sandler's Talk: Bringing more women into FOSS https://video.linux.com/videos/collaboration-summit-2013-bringing-more-women-to-free-and-open-source-software
 * Article about Karen's talk Bringing women into FOSS https://www.linux.com/news/featured-blogs/200-libby-clark/714599-women-in-free-open-source-software
 * Reactions to the article & talk: https://plus.google.com/+gnome/posts/jUSheJrbttC
 * Ethnicity Trends in CS: http://rarlindseysmash.com/posts/2013-05-08-trends
+* What's Pushing Women out of the sciences: http://www.linkedin.com/today/post/article/20130521090321-36792-class-of-2013-what-s-pushing-women-out-of-the-sciences
