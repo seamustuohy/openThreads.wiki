@@ -50,3 +50,4 @@
 * Reactions to the article & talk: https://plus.google.com/+gnome/posts/jUSheJrbttC
 * Ethnicity Trends in CS: http://rarlindseysmash.com/posts/2013-05-08-trends
 * What's Pushing Women out of the sciences: http://www.linkedin.com/today/post/article/20130521090321-36792-class-of-2013-what-s-pushing-women-out-of-the-sciences
+* Quiet: The power of introverts in a world that can't stop talking: http://www.amazon.com/Quiet-Power-Introverts-Talking-ebook/dp/B004J4WNL2/ref=tmm_kin_title_0
