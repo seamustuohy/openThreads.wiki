@@ -3,7 +3,7 @@
 * < 15% female contributor participation
 * Wikipedia 2010 Survey results (interesting!) 
 
-[Software Designers～The People Behind the Code: Sarah Allen, Chief Geek, Mightyverse](http://gihyo.jp/dev/serial/01/software_designers/0021): NYtimes debate
+[Software Designers: The People Behind the Code: Sarah Allen, Chief Geek, Mightyverse](http://gihyo.jp/dev/serial/01/software_designers/0021)
 
 ## Mailing List Participation
 [Evaluating Open Source Participation by Email Traffic](http://redmonk.com/sogrady/2010/10/05/open-source-email-traffic/)
