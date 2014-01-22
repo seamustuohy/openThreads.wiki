@@ -13,15 +13,13 @@ As members of open source communities ourselves, we have seen and heard of insta
 
 ## Presentations
 
-:title: Changing the Ratio of Open Street Communities
-:event: State of the Map 2013
-:slides: http://www.slideshare.net/apw217/sotm-openthreadsfinal/85
-:video: http://archive.org/details/sotmus2013-Alyssa_Wright_-_The_Threads_of_OSM_Discussions_-_Are_the_Doors_Really_Open-68098504
+### Changing the Ratio of Open Street Communities at State of the Map 2013
+http://www.slideshare.net/apw217/sotm-openthreadsfinal/85
+http://archive.org/details/sotmus2013-Alyssa_Wright_-_The_Threads_of_OSM_Discussions_-_Are_the_Doors_Really_Open-68098504
 
 
-:title: OpenThreads: The Community of Mailing Lists presented at FOSS4G-NA
-:slides: www.slideshare.net/apw217/foss4g-naopenthreadsfinal/69
-:event: FOSS4G-NA 2013
+### OpenThreads: The Community of Mailing Lists presented at FOSS4G-NA
+www.slideshare.net/apw217/foss4g-naopenthreadsfinal/69
 
 ## Research Notes
 Some of our research notes so far...
