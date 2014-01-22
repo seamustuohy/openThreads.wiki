@@ -19,7 +19,7 @@ http://www.slideshare.net/apw217/sotm-openthreadsfinal/85
 http://archive.org/details/sotmus2013-Alyssa_Wright_-_The_Threads_of_OSM_Discussions_-_Are_the_Doors_Really_Open-68098504
 
 
-### OpenThreads: The Community of Mailing Lists presented at FOSS4G-NA
+### OpenThreads: The Community of Mailing Lists at FOSS4G-NA
 www.slideshare.net/apw217/foss4g-naopenthreadsfinal/69
 
 ## Research Notes
