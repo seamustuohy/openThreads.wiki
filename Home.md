@@ -15,6 +15,7 @@ As members of open source communities ourselves, we have seen and heard of insta
 
 ### Changing the Ratio of Open Street Communities at State of the Map 2013
 http://www.slideshare.net/apw217/sotm-openthreadsfinal/85
+
 http://archive.org/details/sotmus2013-Alyssa_Wright_-_The_Threads_of_OSM_Discussions_-_Are_the_Doors_Really_Open-68098504
 
 
