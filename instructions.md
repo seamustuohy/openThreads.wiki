@@ -70,9 +70,9 @@ The user level profiles of all list-serv participants. They contain the followin
             'engagement': Average number of replies a user has per thread,
             'averageReplies': the average ammount of replies this individual gets per thread they start
 
-
  * self.msgProf
 The message level profiles of every message. They contain the following bits of data.
+
             "msgID": The message ID
             "date":The date it was sent
             "threadID": The ID of the message that started the threaad this message is within ,
@@ -84,6 +84,8 @@ The message level profiles of every message. They contain the following bits of 
             "gender":A guess at the gender of the message author
 
  * self.threadProf
+The thread level profiles of every thread. They contain the following bits of data.
+
             "ThreadID": The ID of the message that started the thread 
             "writingtime": The total time spent writing all messages in this thread according to the 228 avg char number above.
             "startTime": The time the first post was sent
