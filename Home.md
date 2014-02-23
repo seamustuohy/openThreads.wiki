@@ -11,6 +11,11 @@ In every context we encounter, we carry our personal experiences as biases to th
 
 As members of open source communities ourselves, we have seen and heard of instances of discrimination and disrespect that lead to disengagement of existing participants as well as inhibit new potential members from joining. OpenThreads is a platform for the analysis and visualization of our online conversations -- our mailing lists. The platform contains tools for parsing and visualizing pipermail and mailman lists into participants, messages, and threads. There are as many questions as answers -- Who has a voice? What does it mean to participate?  How does that reflect on the health of our work?  And what can we do to hold ourselves accountable in creating an even more open community for participation? Our goal is that by using common tools to understand our patterns across communities, we will be able to identify and change the conversations so that digital communities can live up to the open, inclusive ideals to which they purport. 
 
+## How to use OpenThreads
+
+[Basic Instructions for stable version](wiki/instructions)
+
+
 ## Presentations
 
 ### Changing the Ratio of Open Street Communities at State of the Map 2013
