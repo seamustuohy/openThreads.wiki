@@ -40,6 +40,8 @@ gender = { u'ÉDOUARD': 'male', u'FRANÇOIS': 'male'}
 
 You need to create a folder called "parsables" in the root directory of the repository and download that file into it. This is the list that the program will use for guessing gender. Once you have the raw data you can get some volunteers to look through the list-serv, or ask around the community to find the gender of those that you missed.  
 
+Before starting you will need the couchdb python package. It can be found at http://code.google.com/p/couchdb-python/
+
 Then you will do the following in a python >2.5  instance to create a parsed listserv object.
 
 ```python
