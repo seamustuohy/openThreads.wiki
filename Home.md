@@ -1,4 +1,4 @@
-Welcome to the openthreads wiki!
+**NOTE: This project has been DISCONTINUED. Feel free to contact the author if you have questions about the codebase or original project.**
 
 ## OpenThreads: Visualizing Open Communications
 
