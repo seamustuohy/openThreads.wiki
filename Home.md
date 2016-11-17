@@ -41,3 +41,5 @@ Some of our research notes so far...
 
 ### Links that might be useful
 * [Google Groups Parsing](http://saturnboy.com/2010/03/scraping-google-groups/)
+* [Open Maps Wiki](http://wiki.openstreetmap.org/wiki/Join_the_community)
+* [Reditt Urban Planning](https://www.reddit.com/r/urbanplanning/comments/4oikqx/free_cad_files_of_241_major_world_cities/)
